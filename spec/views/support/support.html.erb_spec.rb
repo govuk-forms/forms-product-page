@@ -11,9 +11,8 @@ describe "support/support.html.erb", type: :view do
 
   it "asks what the user needs help with" do
     expect(rendered).to have_css("legend", text: I18n.t("helpers.legend.support_form.i_need_help_with"))
-    expect(rendered).to have_field(I18n.t("helpers.label.support_form.i_need_help_with_options.about_forms"), type: "radio")
-    expect(rendered).to have_field(I18n.t("helpers.label.support_form.i_need_help_with_options.other_government_service"), type: "radio")
-    expect(rendered).to have_field(I18n.t("helpers.label.support_form.i_need_help_with_options.using_forms"), type: "radio")
+    expect(rendered).to have_field(I18n.t("helpers.label.support_form.i_need_help_with_options.government_service_team"), type: "radio")
+    expect(rendered).to have_field(I18n.t("helpers.label.support_form.i_need_help_with_options.public"), type: "radio")
   end
 
   it "renders the title" do
