@@ -31,8 +31,8 @@ RSpec.describe ServiceNavigationComponent::View, type: :component do
 
     context "when no sign-in link is supplied" do
       it "has no items with the app-service-navigation__item--featured" do
-        expect(page).not_to have_css(".app-service-navigation__item--featured")
-        expect(page).not_to have_link("Sign in")
+        expect(page).to have_no_css(".app-service-navigation__item--featured")
+        expect(page).to have_no_link("Sign in")
       end
     end
 
@@ -49,13 +49,13 @@ RSpec.describe ServiceNavigationComponent::View, type: :component do
 
     context "when on the homepage" do
       it "renders the navigation items as inactive" do
-        expect(page).not_to have_selector(
+        expect(page).to have_no_css(
           ".govuk-service-navigation__item.govuk-service-navigation__item--active",
         )
       end
 
       it "inverts the colours" do
-        expect(page).to have_selector(
+        expect(page).to have_css(
           ".govuk-service-navigation.govuk-service-navigation--inverse",
         )
       end
@@ -72,7 +72,7 @@ RSpec.describe ServiceNavigationComponent::View, type: :component do
         end
 
         it "does not invert the colours" do
-          expect(page).not_to have_selector(
+          expect(page).to have_no_css(
             ".govuk-service-navigation.govuk-service-navigation--inverse",
           )
         end

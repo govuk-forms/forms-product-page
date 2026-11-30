@@ -47,7 +47,7 @@ RSpec.describe "Pages", type: :request do
     end
 
     it "does not contain the cookie banner" do
-      expect(Capybara.string(response.body)).not_to have_selector("#cookie-banner")
+      expect(Capybara.string(response.body)).to have_no_css("#cookie-banner")
     end
   end
 end
