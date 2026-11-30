@@ -15,7 +15,7 @@ RSpec.describe "layouts/application", type: :view do
     end
 
     it "contains a link to the accessibility statement" do
-      expect(rendered).to have_selector(
+      expect(rendered).to have_css(
         ".govuk-footer",
       ) do |footer|
         expect(footer).to have_link(I18n.t("footer.meta_items.accessibility"), href: "/accessibility")
@@ -23,7 +23,7 @@ RSpec.describe "layouts/application", type: :view do
     end
 
     it "contains a link to the cookies page" do
-      expect(rendered).to have_selector(
+      expect(rendered).to have_css(
         ".govuk-footer",
       ) do |footer|
         expect(footer).to have_link(I18n.t("footer.meta_items.cookies"), href: "/cookies")
@@ -31,7 +31,7 @@ RSpec.describe "layouts/application", type: :view do
     end
 
     it "contains a link to the privacy statement" do
-      expect(rendered).to have_selector(
+      expect(rendered).to have_css(
         ".govuk-footer",
       ) do |footer|
         expect(footer).to have_link(I18n.t("footer.meta_items.privacy"), href: "/privacy")
@@ -39,7 +39,7 @@ RSpec.describe "layouts/application", type: :view do
     end
 
     it "contains a link to the terms of use" do
-      expect(rendered).to have_selector(
+      expect(rendered).to have_css(
         ".govuk-footer",
       ) do |footer|
         expect(footer).to have_link(I18n.t("footer.meta_items.terms_of_use"), href: "/terms-of-use")
@@ -47,7 +47,7 @@ RSpec.describe "layouts/application", type: :view do
     end
 
     it "contains a link to the GDS organisation page" do
-      expect(rendered).to have_selector(
+      expect(rendered).to have_css(
         ".govuk-footer",
       ) do |footer|
         expect(footer).to have_link("Government Digital Service", href: "https://www.gov.uk/government/organisations/government-digital-service")
