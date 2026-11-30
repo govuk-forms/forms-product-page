@@ -4,12 +4,14 @@ feature "Cookie banner", type: :system do
   describe "when JavaScript is disabled", js: false do
     it "is hidden" do
       visit root_path
-      expect(page).not_to have_selector("#cookie-banner")
+      expect(page).to have_text("GOV.UK Forms")
+      expect(page).to have_no_css("#cookie-banner")
     end
 
     it "does not load in Google Analytics" do
       visit root_path
-      expect(page).not_to have_selector('script[src*="googletagmanager"]', visible: :hidden)
+      expect(page).to have_text("GOV.UK Forms")
+      expect(page).to have_no_css('script[src*="googletagmanager"]', visible: :hidden)
     end
   end
 
