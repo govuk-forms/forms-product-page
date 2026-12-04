@@ -9,33 +9,65 @@ en:
               blank: Enter your email address
               invalid_email: Enter an email address in the correct format, like name@example.com
             i_need_help_with:
-              blank: Select one option
+              blank: Select whether you work in government or are a member of the public
             message:
-              blank: Enter your message
+              blank: Enter details of your request
+              blank_feature_request: Enter what you would like to change or improve
+              blank_general_question: Enter your question
+              blank_help_using: Enter what you need help with
+              blank_something_else: Enter what you would like to tell us
+              blank_technical_issue: Enter details of the problem
             name:
               blank: Enter your name
-            question:
-              blank: Enter your question
+            request_type:
+              inclusion: Select what you want to contact us about
   helpers:
+    hint:
+      support_form:
+        request_details:
+          feature_request: Tell us what you want to change or improve and why it would help. Do not include any personal data.
+          general_question: Do not include any personal data.
+          help_using: Tell us what you want to do and where you got stuck. Do not include any personal data.
+          something_else: Do not include any personal data.
+          technical_issue: Tell us what happened, what you expected to happen and the name of the form, if it’s about a specific form. Do not include any personal data.
+        request_type_options:
+          general_question: For example, who can use it or how we handle data
+          help_using: For example, how to set up a question or publish a form
+          technical_issue: Something is not working as you expected
     label:
       support_form:
         email_address: Your email address
         i_need_help_with_options:
-          about_forms: I work in a government service team and have a question about GOV.UK Forms
-          other_government_service: I’m a member of the public with a question about a government form or service
-          using_forms: I work in a government service team and need help using GOV.UK Forms
-        message: Your message
+          government_service_team: I work in government
+          public: I’m a member of the public with a question about a government form or service
         name: Your name
-        question: Your question
+        request_details:
+          feature_request: What would you like to change or improve?
+          general_question: What is your question?
+          help_using: What do you need help with?
+          something_else: What would you like to tell us?
+          technical_issue: What is the problem?
+        request_type_options:
+          feature_request: A suggestion for a new feature or improvement
+          general_question: Another question about GOV.UK Forms
+          help_using: Help using GOV.UK Forms
+          something_else: Something else
+          technical_issue: A technical problem
     legend:
       support_form:
-        i_need_help_with: What do you need help with?
+        i_need_help_with: Which of these describes you?
+        request_type: What do you want to contact us about?
   page_titles:
     support:
-      about_forms: Question about GOV.UK Forms
       confirmation: Message sent
+      request_type: What do you want to contact us about?
+      request_details:
+        feature_request: Suggest a feature or improvement to GOV.UK Forms
+        general_question: Ask a question about GOV.UK Forms
+        help_using: Get help using GOV.UK Forms
+        something_else: Contact GOV.UK Forms support
+        technical_issue: Report a technical problem with GOV.UK Forms
       support: Support
-      using_forms: Help using GOV.UK Forms
   support:
     confirmation:
       body_html: |
