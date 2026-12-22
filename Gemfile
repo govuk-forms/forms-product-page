@@ -6,7 +6,7 @@ ruby file: ".ruby-version"
 gem "rails", "~> 8.1.4"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 
 # Alpine requires these to build the assets
 gem "tzinfo"
@@ -33,7 +33,7 @@ gem "govuk-components", "~> 6"
 gem "govuk_design_system_formbuilder", "~> 6"
 
 # For pausing pipelines
-gem "aws-sdk-codepipeline", "~> 1.133"
+gem "aws-sdk-codepipeline", "~> 1.134"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
