@@ -79,11 +79,11 @@ GEM
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
     aws-eventstream (1.4.1)
-    aws-partitions (1.1320.0)
-    aws-sdk-codepipeline (1.134.0)
-      aws-sdk-core (~> 3, >= 3.276.0)
+    aws-partitions (1.1325.0)
+    aws-sdk-codepipeline (1.135.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-core (3.276.0)
+    aws-sdk-core (3.277.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -416,7 +416,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  aws-sdk-codepipeline (~> 1.134)
+  aws-sdk-codepipeline (~> 1.135)
   brakeman (~> 8.1.1)
   bundler-audit (~> 0.9.3)
   capybara
@@ -457,9 +457,9 @@ CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   aws-eventstream (1.4.1) sha256=ceb6a99c61df4bb00344e54aed0351574beca24f87a0d1487d1d2ed80929ce96
-  aws-partitions (1.1320.0) sha256=dcb9ab51367b2a6147d0389f591bd274843a355264666c27328b62a1f2eaf0a5
-  aws-sdk-codepipeline (1.134.0) sha256=f97abad0cb349b52103764ac880861afa4d39ef71b4008291ce62628337ca591
-  aws-sdk-core (3.276.0) sha256=afc105ba3a816c414b5df3d1c30ae4b38d8bb64783d425859fa51f4e06bd1108
+  aws-partitions (1.1325.0) sha256=ba6162ac9c95514030c51e822cf42a7efd185e4e82b8e11b824193ca72e61095
+  aws-sdk-codepipeline (1.135.0) sha256=68b6c46d23bff32c2e08d11cdbf31b9aecf7b36a773d825828729fc402c6610e
+  aws-sdk-core (3.277.0) sha256=ca7416bdbf39c72360c18e44c316989a7c4b0655916e6cf661631417f0be42da
   aws-sigv4 (1.12.1) sha256=6973ff95cb0fd0dc58ba26e90e9510a2219525d07620c8babeb70ef831826c00
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
